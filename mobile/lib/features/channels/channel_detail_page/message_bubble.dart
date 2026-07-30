@@ -37,7 +37,7 @@ class _MessageBubble extends ConsumerWidget {
     // Build mention names map from event p-tags.
     final userCache = ref.watch(userCacheProvider);
     final knownAgentPubkeys = ref.watch(
-      mentionAgentPubkeysProvider(currentChannelId),
+      agentMentionPubkeysProvider(currentChannelId),
     );
     final mentionNames = <String, String>{};
     final agentMentionPubkeys = <String>{};
